@@ -1,16 +1,40 @@
-# quiz_app
+# Quiz App
 
-A new Flutter project.
+A multiple-choice quiz app built with Flutter that shows a results summary with the correct answers at the end.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Start screen, question flow and results screen
+- Shuffled answer options for each question
+- Results summary comparing your answers with the correct ones
+- Restart the quiz from the results screen
 
-A few resources to get you started if this is your first Flutter project:
+## Tech stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter / Dart
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Getting started
+
+Requires the [Flutter SDK](https://docs.flutter.dev/get-started/install).
+
+```bash
+git clone https://github.com/diegoabreug/quiz-app.git
+cd quiz-app
+flutter pub get
+flutter run
+```
+
+## Project structure
+
+```
+lib/
+├── main.dart
+├── quiz.dart              # Screen state management
+├── data/questions.dart    # Question bank
+├── models/quiz_question.dart
+└── screens/               # Start, question, result screens
+```
+
+## Author
+
+**Diego Abreu** · [GitHub](https://github.com/diegoabreug)
